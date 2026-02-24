@@ -1,0 +1,34 @@
+PR.3 - Derivable Judgement
+Part A - Theoretical Foundation
+
+1. What is Inferential Statistics?
+Inferential statistics uses sample data to draw conclusions about a larger population. 
+It relies on probability theory to estimate parameters and test hypotheses.
+
+2. What is Hypothesis Testing and its components?
+Hypothesis testing is a statistical method used to test assumptions about population parameters.
+It includes Null Hypothesis (H0), Alternative Hypothesis (H1), test statistic, p-value, and significance level.
+
+3. Explain Confidence Interval and Critical Value.
+A confidence interval gives a range within which the population parameter is likely to lie.
+A critical value is the threshold value used to decide whether to reject the null hypothesis.
+
+4. Define p-value.
+The p-value is the probability of obtaining results as extreme as the observed results assuming H0 is true.
+If p-value < 0.05, we reject the null hypothesis.
+
+5. Differentiate Type I and Type II errors.
+Type I Error(False Positive): Rejecting a true null hypothesis.
+Type II Error(False Negative): Failing to reject a false null hypothesis.
+
+6. Brief description of tests.
+Z-test: Used for large samples when population variance is known.
+T-test: Used for small samples when variance is unknown.
+Chi-square test: Used for categorical data to test independence.
+ANOVA: Used to compare means of more than two groups.
+
+7. What is Covariance?
+Covariance measures how two variables vary together.
+
+8. What is Correlation?
+Correlation measures the strength and direction of the relationship between two variables.
